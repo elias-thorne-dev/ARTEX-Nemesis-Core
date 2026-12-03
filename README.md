@@ -17,7 +17,9 @@
 Use code with caution!
 
 2. Add your target details and API/proxy stack in config.ini.
-3. Launch the orchestrator:bash
+
+4. Launch the orchestrator:
+```bash
 python3 orchestrator.py
 
 Use code with caution!
