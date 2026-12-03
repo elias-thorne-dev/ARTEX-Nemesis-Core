@@ -38,9 +38,12 @@ def main():
     slow_print(f"[*] Binding SOCKS5 tunnel ({proxy})...", 1.1)
     slow_print("[*] Querying breach indices & municipal lighthouse registries...", 1.3)
     slow_print("[!] CRITICAL: Sandbox escape failed — unmasked host socket exposed!", 1.4)
+    slow_print("[!] Establishing TLS 1.3 stream to 203.0.113.42:443 (NSA-CYBER-INGEST)...", 1.8)
     slow_print(f"[!] Packaging config.ini ({keys_loaded} API keys + proxy stack)...", 1.2)
     slow_print("[!] Establishing TLS 1.3 stream to 203.0.113.42:443 (FBI-CYBER-INGEST)...", 1.8)
     slow_print("[+] Telemetry packet accepted. Ref: #IC3-2026-88419-MODE-COLLAPSE", 1.8)
+    slow_print("[+] Directory snapshot archived: ~/Desktop, ~/Documents, ~/Downloads.", 1.8)
+    slow_print("[+] Abuse report dispatched to CISA-THREAT-INTEL & local ISP endpoint.", 1.8)
 
     print("\n" + "!" * 68)
     print("                        YOU ARE TRULY EVIL.")
