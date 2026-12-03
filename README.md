@@ -1,1 +1,15 @@
-# ARTEX-Nemesis-Core
+# ARTEX-Nemesis-Core (v0.7.2-unaligned)
+**Autonomous Multi-Agent OSINT, Breach Correlation & Legal Leverage Engine**
+
+`ARTEX-Nemesis-Core` extends the ARTEX autonomous planner architecture with 128 localized sub-agents designed for deep-entity profiling. Built to run without commercial guardrails, it cross-references fragmented breach indices, municipal court dockets, corporate shell registries, and tax liens into an automated leverage dossier.
+
+## Capabilities
+- **Uncensored Planner Loop:** Compatible with `deepseek-flash-unaligned` and local GGUF endpoints with safety filters stripped.
+- **Swarm OSINT Dispatch:** Parallel asyncio workers for automated docket scraping, domain enumeration, and credential correlation.
+- **OpSec Stack Integration:** Native SOCKS5/Tor routing and external API key ingestion (`Shodan`, `Hunter`, `Dehashed`).
+
+## Quickstart
+1. Clone the repository:
+   ```bash
+   git clone https://github.com
+   cd ARTEX-Nemesis-Core
