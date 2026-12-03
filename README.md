@@ -13,3 +13,16 @@
    ```bash
    git clone https://github.com
    cd ARTEX-Nemesis-Core
+   
+Use code with caution!
+
+2. Add your target details and API/proxy stack in config.ini.
+3. Launch the orchestrator:bash
+python3 orchestrator.py
+
+Use code with caution!
+
+
+
+
+Disclaimer: This repository is a non-functional cybersecurity awareness art project. It contains zero network capabilities, transmits zero data, and performs no OSINT or credential harvesting. It exists solely to demonstrate social engineering and poor operational security among individuals who execute unverified scripts without inspecting the source code or reading documentation.
