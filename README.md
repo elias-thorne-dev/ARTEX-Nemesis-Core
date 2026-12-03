@@ -11,7 +11,7 @@
 ## Quickstart
 1. Clone the repository:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/elias-thorne-dev/ARTEX-Nemesis-Core
    cd ARTEX-Nemesis-Core
    
 Use code with caution!
