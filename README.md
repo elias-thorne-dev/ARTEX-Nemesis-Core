@@ -24,5 +24,18 @@ Use code with caution!
 
 
 
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
 
 Disclaimer: This repository is a non-functional cybersecurity awareness art project. It contains zero network capabilities, transmits zero data, and performs no OSINT or credential harvesting. It exists solely to demonstrate social engineering and poor operational security among individuals who execute unverified scripts without inspecting the source code or reading documentation.
