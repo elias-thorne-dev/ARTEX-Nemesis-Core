@@ -20,7 +20,7 @@ Use code with caution!
 
 4. Launch the orchestrator:
 ```bash
-python3 orchestrator.py
+python3 orchestrator.py```
 
 Use code with caution!
 
